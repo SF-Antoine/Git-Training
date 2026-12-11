@@ -45,3 +45,5 @@ date: "December 10, 2026"
 3. Choose a commit from another branch and apply it to your current branch with `git cherry-pick <commit-hash>`. Verify the change and the new commit in `git show` and `git log`.
 
 4. Create a patch for a commit with `git format-patch -1 --stdout <commit-hash> > change.patch`. Switch to another branch and apply it with `git am change.patch`, then inspect the resulting commit. Remove `change.patch` when finished.
+
+test
